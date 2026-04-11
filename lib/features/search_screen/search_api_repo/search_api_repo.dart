@@ -6,7 +6,7 @@ import '../../../core/constants/constants.dart';
 import '../../../core/networking/api_end_points.dart';
 import '../../../core/networking/api_helper.dart';
 
-class SearchApiService {
+class SearchApiRepo {
   getSearchArticles({required String query}) async {
     try {
       final response = await ApiHelper.getRequest(

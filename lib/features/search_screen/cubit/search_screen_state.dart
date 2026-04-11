@@ -1,6 +1,16 @@
-part of 'search_screen_cubit.dart';
 
-@immutable
-sealed class SearchScreenState {}
+import '../../home_screen/models/articles_model.dart';
 
-final class SearchScreenInitial extends SearchScreenState {}
+abstract class SearchScreenState {}
+class SearchScreenInitialState extends SearchScreenState{}
+class SearchScreenLoadingState extends SearchScreenState{}
+class SearchScreenSuccessState extends SearchScreenState{
+  final ArticlesModel articlesModel;
+
+  SearchScreenSuccessState({required this.articlesModel});
+}
+class SearchScreenFailureState extends SearchScreenState{
+  final String error;
+
+  SearchScreenFailureState({required this.error});
+}

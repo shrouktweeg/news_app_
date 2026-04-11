@@ -5,7 +5,7 @@ import 'package:news_api/core/networking/api_end_points.dart';
 import 'package:news_api/core/networking/api_helper.dart';
 import 'package:news_api/features/home_screen/models/articles_model.dart';
 
-class HeadLineApiService {
+class HeadLineApiRepo {
   getTopHeadLineArticles() async {
     try {
       final response = await ApiHelper.getRequest(
