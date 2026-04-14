@@ -66,8 +66,7 @@ context.read<HomeScreenCubit>().getTopHeadLineArticles();
              );
            }
            else{
-             return SingleChildScrollView(
-               child: Column(
+             return Column(
                  children: [
                    CustomHeightSizedBox(height: 16),
                    CustomCategory(),
@@ -79,8 +78,7 @@ context.read<HomeScreenCubit>().getTopHeadLineArticles();
                    Expanded(
                        child: CustomListViewItems(articlesList: state.articlesModel.articles??[],))
                  ],
-               ),
-             );
+               );
            }
          }
          return Center(
